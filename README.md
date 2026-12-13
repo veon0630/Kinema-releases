@@ -1,6 +1,9 @@
-# Kinema
+<p align="center"><img src="images/icon.svg" width="96" alt="Kinema 图标"></p>
+<h1 align="center">Kinema</h1>
 
 Kinema 是 Windows 上的视频与音声播放器，可按 funscript 脚本同步控制 T-Code 设备。它带有媒体库，支持多轴脚本和一部视频多套脚本，也可以跟随 HereSphere 播放。运动引擎来自 [MultiFunPlayer](https://github.com/Yoooi0/MultiFunPlayer)。
+
+![播放视频，右侧为控制面板](images/playing.webp)
 
 ## 安装
 
@@ -22,6 +25,8 @@ Kinema 是 Windows 上的视频与音声播放器，可按 funscript 脚本同�
 
 ## 媒体库
 
+![媒体库首页](images/library.webp)
+
 媒体库分为视频库和音声库，新建时选择。两种库都只读取媒体文件，不改变文件夹结构。
 
 ### 视频库
@@ -39,6 +44,8 @@ Kinema 是 Windows 上的视频与音声播放器，可按 funscript 脚本同�
 - 文件名含 `180`、`LR`、`SBS` 等标记的视频识别为 VR，默认在 HereSphere 中打开。识别有误时可在“整理”中更改。
 
 ### 音声库
+
+![播放音声并显示歌词](images/audio.webp)
 
 名称含 RJ、VJ 或 BJ 编号的文件夹为一部作品，其中的子文件夹均归入该作品。作品上层的文件夹作为分类，可以任意嵌套：
 
@@ -102,6 +109,10 @@ Kinema 是 Windows 上的视频与音声播放器，可按 funscript 脚本同�
 - 视频旁和 `scripts` 根目录不要同时放同名脚本，否则无法确定默认方案。
 - 一个文件夹中有多个视频时，同样可以使用 `scripts/方案名/`，每个视频使用其中与自己同名的脚本；也可以写成 `scripts/视频名/方案名/`。
 
+在作品详情中打开“脚本方案”，可以查看所有方案并指定默认使用哪一套：
+
+<p align="center"><img src="images/scripts.webp" width="400" alt="脚本方案"></p>
+
 ### 名称不一致的脚本
 
 `作品.mp4` 与 `作品_4K.mp4` 名称不同，不会自动共用脚本。在作品详情中打开“脚本方案”，选择脚本文件并保存即可，无需改名或复制。也可以在其中指定默认方案。
@@ -126,3 +137,5 @@ Kinema 是 Windows 上的视频与音声播放器，可按 funscript 脚本同�
 ## 许可证
 
 MultiFunPlayer 采用 MIT 许可证。其他组件的版本、源代码地址和许可证见“设置 → 关于”。
+
+截图中的媒体和脚本均为示例内容。
