@@ -136,6 +136,8 @@ Kinema 是 Windows 上的视频与音声播放器，可按 funscript 脚本同�
 
 ## 许可证
 
-MultiFunPlayer 采用 MIT 许可证。其他组件的版本、源代码地址和许可证见“设置 → 关于”。
+Kinema 可免费用于个人用途，未公开源代码。未经许可，不得修改后再发布，也不得出售。完整条款见 [LICENSE.txt](LICENSE.txt)。
+
+运动引擎 MultiFunPlayer 采用 MIT 许可证。其他组件的版本、源代码地址和许可证见“设置 → 关于”。
 
 截图中的媒体和脚本均为示例内容。
