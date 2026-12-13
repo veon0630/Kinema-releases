@@ -1,7 +1,7 @@
 <p align="center"><img src="images/icon.svg" width="96" alt="Kinema 图标"></p>
 <h1 align="center">Kinema</h1>
 
-Kinema 是 Windows 上的视频与音声播放器，可按 funscript 脚本同步控制 T-Code 设备。它带有媒体库，支持多轴脚本和一部视频多套脚本，也可以跟随 HereSphere 播放。运动引擎来自 [MultiFunPlayer](https://github.com/Yoooi0/MultiFunPlayer)。
+Kinema 是 Windows 上的视频与音声播放器，可按 funscript 脚本同步控制 T-Code 设备。它带有媒体库，支持多轴脚本和一部视频多套脚本，也可以跟随 HereSphere 播放，并支持用手机、平板或其他电脑的浏览器遥控。运动引擎来自 [MultiFunPlayer](https://github.com/Yoooi0/MultiFunPlayer)。
 
 ![播放视频，右侧为控制面板](images/playing.webp)
 
@@ -127,6 +127,18 @@ Kinema 是 Windows 上的视频与音声播放器，可按 funscript 脚本同�
 - **在 HereSphere 中选片**：在控制面板的“来源”中连接 HereSphere，之后打开的视频会自动识别脚本。
 
 视频在 HereSphere 中播放，脚本由 Kinema 识别并输出到设备。
+
+## 网页遥控
+
+同一局域网内的手机、平板和其他电脑可以用浏览器遥控 Kinema，无需安装应用。画面始终在运行 Kinema 的电脑上播放。
+
+1. 在“设置 → 手机与其他设备”中开启局域网访问。Windows 防火墙询问时，选择“专用网络”。
+2. 用手机扫描页面中的二维码，或在浏览器中输入显示的地址。
+3. 点击“请求连接”，然后在电脑上点击“允许”。每台设备只需允许一次，可以随时移除。
+
+- **可以遥控**：播放、音量、选片、脚本方案、临时 Motion、各轴范围，以及停止设备。媒体库管理、设备授权、备份和更新只能在电脑上进行。
+- **断开连接**：默认不影响设备当前的动作。如需断开后停止，在该设备的“设置”中开启“此设备断开时停止动作”，约 10 秒后生效。网络中断时无法远程停止设备，请确保可以随时切断设备电源。
+- **安全**：局域网内的普通连接没有加密，请勿将端口（默认 8800）开放到公网。需要加密连接时，可通过 Tailscale 启用 HTTPS，步骤见同一设置页。
 
 ## 数据
 
